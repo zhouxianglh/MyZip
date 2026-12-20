@@ -1,0 +1,22 @@
+# Build output
+dist/
+dist-pkg/
+build.rsp
+selftest/
+
+# Visual Studio / MSBuild artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Local packages and archives
+*.zip
+*.7z
+*.rar
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
